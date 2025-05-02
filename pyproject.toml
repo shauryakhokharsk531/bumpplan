@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "bumpplan"
+version = "0.1.0"
+description = "Smallest constraint-consistent set of version bumps that clears the fixable advisories in a Python lockfile."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "bumpplan contributors" }]
+keywords = ["vulnerability-management", "dependency-resolution", "osv", "supply-chain-security"]
+dependencies = ["packaging>=24.0", "typer>=0.12"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "hypothesis>=6.100"]
+
+[project.scripts]
+bumpplan = "bumpplan.cli:app"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/bumpplan"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-p no:cacheprovider"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

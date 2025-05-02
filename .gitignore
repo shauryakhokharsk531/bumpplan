@@ -1,0 +1,14 @@
+/.tmp/
+/.venv/
+/src/**/__pycache__/
+/tests/__pycache__/
+/src/**/*.py[cod]
+/tests/**/*.py[cod]
+/.pytest_cache/
+/.ruff_cache/
+/.hypothesis/
+/dist/
+/build/
+/*.egg-info/
+/src/*.egg-info/
+/requirements.fixed.txt
