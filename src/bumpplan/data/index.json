@@ -1,0 +1,1063 @@
+{
+ "arrowlite": {
+  "0.5.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "0.6.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "0.7.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "authlite": {
+  "1.5.0": {
+   "requires_dist": [
+    "jwtcore>=2.0,<2.4"
+   ],
+   "yanked": false
+  },
+  "1.6.0": {
+   "requires_dist": [
+    "jwtcore>=2.0,<2.4"
+   ],
+   "yanked": false
+  },
+  "1.7.0": {
+   "requires_dist": [
+    "jwtcore>=2.0,<2.4"
+   ],
+   "yanked": false
+  },
+  "1.8.0": {
+   "requires_dist": [
+    "jwtcore>=2.0,<2.4"
+   ],
+   "yanked": false
+  },
+  "1.9.0": {
+   "requires_dist": [
+    "jwtcore>=2.0,<3",
+    "cryptobox>=3.2"
+   ],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [
+    "jwtcore>=2.4,<3",
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  }
+ },
+ "backportlib": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "cachelayer": {
+  "1.0.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  }
+ },
+ "certstore": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "cloudcore": {
+  "1.6.0": {
+   "requires_dist": [
+    "urlpool<2.1",
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "1.7.0": {
+   "requires_dist": [
+    "urlpool<2.1",
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "1.8.0": {
+   "requires_dist": [
+    "urlpool<2.1",
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "1.9.0": {
+   "requires_dist": [
+    "urlpool>=2.0,<3",
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [
+    "urlpool>=2.2,<3",
+    "retryloop>=1.0"
+   ],
+   "yanked": false
+  }
+ },
+ "cryptobox": {
+  "3.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "3.0.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "3.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "3.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "3.3.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "4.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "datekit": {
+  "1.0.0": {
+   "requires_dist": [
+    "tzinfo2>=2020.1",
+    "backportlib>=1.0; python_version < \"3.9\""
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "tzinfo2>=2020.1",
+    "backportlib>=1.0; python_version < \"3.9\""
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "tzinfo2>=2020.1",
+    "backportlib>=1.0; python_version < \"3.9\""
+   ],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [
+    "tzinfo2>=2020.1",
+    "backportlib>=1.0; python_version < \"3.9\""
+   ],
+   "yanked": false
+  },
+  "1.4.0": {
+   "requires_dist": [
+    "tzinfo2>=2020.1",
+    "backportlib>=1.0; python_version < \"3.9\""
+   ],
+   "yanked": false
+  }
+ },
+ "featstore": {
+  "3.5.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "tablekit>=3.0",
+    "cachelayer>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.8.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "tablekit>=3.0",
+    "cachelayer>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.9.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "tablekit>=3.0",
+    "cachelayer>=1.0"
+   ],
+   "yanked": false
+  },
+  "4.0.0": {
+   "requires_dist": [
+    "numkit>=1.22",
+    "tablekit>=3.2",
+    "cachelayer>=1.2"
+   ],
+   "yanked": false
+  },
+  "4.1.0": {
+   "requires_dist": [
+    "numkit>=1.22",
+    "tablekit>=3.2",
+    "cachelayer>=1.2"
+   ],
+   "yanked": false
+  },
+  "4.2.0": {
+   "requires_dist": [
+    "numkit>=1.22",
+    "tablekit>=3.2",
+    "cachelayer>=1.2"
+   ],
+   "yanked": false
+  }
+ },
+ "fontbox": {
+  "1.5.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "httpkit": {
+  "3.0.0": {
+   "requires_dist": [
+    "urlpool>=2.0,<3",
+    "certstore>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.0.1": {
+   "requires_dist": [
+    "urlpool>=2.0,<3",
+    "certstore>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.0.2": {
+   "requires_dist": [
+    "urlpool>=2.0,<3",
+    "certstore>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.0.3": {
+   "requires_dist": [
+    "urlpool>=2.2,<3",
+    "certstore>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.0.4": {
+   "requires_dist": [
+    "urlpool>=2.2,<3",
+    "certstore>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.1.0": {
+   "requires_dist": [
+    "urlpool>=2.2,<3",
+    "certstore>=1.1"
+   ],
+   "yanked": false
+  }
+ },
+ "idnakit": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "imgtool": {
+  "4.9.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "5.0.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "5.0.1": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "5.1.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "5.2.0": {
+   "requires_dist": [
+    "fontbox>=2.2"
+   ],
+   "yanked": false
+  }
+ },
+ "jwtcore": {
+  "2.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.3.0": {
+   "requires_dist": [
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  },
+  "2.3.1": {
+   "requires_dist": [
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  },
+  "2.4.0": {
+   "requires_dist": [
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  },
+  "2.4.1": {
+   "requires_dist": [
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  },
+  "3.0.0": {
+   "requires_dist": [
+    "cryptobox>=3.0"
+   ],
+   "yanked": false
+  }
+ },
+ "logfmt": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "markupsafe2": {
+  "2.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.2": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.1.3": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "mdparse": {
+  "2.0.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.3.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.3.1": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.3.2": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.3.3": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.3.4": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.4.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  }
+ },
+ "modelio": {
+  "2.6.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.7.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.8.0": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.8.1": {
+   "requires_dist": [
+    "numkit>=1.20",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "3.0.0": {
+   "requires_dist": [
+    "numkit>=1.24",
+    "treeboost>=1.0",
+    "featstore>=4.0,<4.2"
+   ],
+   "yanked": false
+  }
+ },
+ "numkit": {
+  "1.20.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.21.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.22.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.23.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.24.2": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.25.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.26.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.26.4": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "pdfgen": {
+  "4.0.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "4.1.0": {
+   "requires_dist": [
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  },
+  "4.2.0": {
+   "requires_dist": [
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  },
+  "4.3.0": {
+   "requires_dist": [
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  }
+ },
+ "queuekit": {
+  "2.0.0": {
+   "requires_dist": [
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [
+    "retryloop>=1.0,<2"
+   ],
+   "yanked": false
+  }
+ },
+ "retryloop": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "ruleengine": {
+  "1.0.0": {
+   "requires_dist": [
+    "yamlish>=5.0,<7",
+    "datekit>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "yamlish>=5.0,<7",
+    "datekit>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "yamlish>=5.0,<7",
+    "datekit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [
+    "yamlish>=6.0",
+    "datekit>=1.2"
+   ],
+   "yanked": false
+  }
+ },
+ "schemakit": {
+  "1.0.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [
+    "typeshim>=1.0"
+   ],
+   "yanked": false
+  }
+ },
+ "scorecore": {
+  "0.8.0": {
+   "requires_dist": [
+    "featstore>=3.5",
+    "modelio>=2.0",
+    "numkit>=1.20",
+    "ruleengine>=1.0",
+    "tablekit>=3.0",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "0.9.0": {
+   "requires_dist": [
+    "featstore>=3.5",
+    "modelio>=2.0",
+    "numkit>=1.20",
+    "ruleengine>=1.0",
+    "tablekit>=3.0",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.0.0": {
+   "requires_dist": [
+    "featstore>=3.5",
+    "modelio>=2.0",
+    "numkit>=1.20",
+    "ruleengine>=1.0",
+    "tablekit>=3.0",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "featstore>=3.5",
+    "modelio>=2.0",
+    "numkit>=1.20",
+    "ruleengine>=1.0",
+    "tablekit>=3.0",
+    "treeboost>=1.0"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "featstore>=3.8",
+    "modelio>=2.6",
+    "numkit>=1.22",
+    "ruleengine>=1.1",
+    "tablekit>=3.2",
+    "treeboost>=1.1",
+    "queuekit>=2.0"
+   ],
+   "yanked": false
+  }
+ },
+ "svgrender": {
+  "1.0.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "1.4.0": {
+   "requires_dist": [
+    "fontbox>=1.5"
+   ],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [
+    "imgtool>=5.0",
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [
+    "imgtool>=5.0",
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.1.1": {
+   "requires_dist": [
+    "imgtool>=5.0",
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [
+    "imgtool>=5.0",
+    "fontbox>=2.0"
+   ],
+   "yanked": false
+  }
+ },
+ "tablekit": {
+  "3.0.0": {
+   "requires_dist": [
+    "numkit>=1.20,<1.26",
+    "arrowlite>=0.5"
+   ],
+   "yanked": false
+  },
+  "3.1.0": {
+   "requires_dist": [
+    "numkit>=1.20,<1.26",
+    "arrowlite>=0.5"
+   ],
+   "yanked": false
+  },
+  "3.2.0": {
+   "requires_dist": [
+    "numkit>=1.22,<3",
+    "arrowlite>=0.5"
+   ],
+   "yanked": false
+  },
+  "3.3.0": {
+   "requires_dist": [
+    "numkit>=1.22,<3",
+    "arrowlite>=0.5"
+   ],
+   "yanked": false
+  },
+  "4.0.0": {
+   "requires_dist": [
+    "numkit>=1.26",
+    "arrowlite>=0.6"
+   ],
+   "yanked": false
+  }
+ },
+ "tmplengine": {
+  "3.0.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.1": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.2": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.3": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.4": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.1.5": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  },
+  "3.2.0": {
+   "requires_dist": [
+    "markupsafe2>=2.0"
+   ],
+   "yanked": false
+  }
+ },
+ "treeboost": {
+  "1.0.0": {
+   "requires_dist": [
+    "numkit>=1.20,<1.26"
+   ],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [
+    "numkit>=1.20,<1.26"
+   ],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "numkit>=1.22"
+   ],
+   "yanked": false
+  },
+  "2.0.0": {
+   "requires_dist": [
+    "numkit>=1.24"
+   ],
+   "yanked": false
+  }
+ },
+ "typeshim": {
+  "1.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "tzinfo2": {
+  "2020.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2021.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2022.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2023.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "2024.1": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ },
+ "urlpool": {
+  "2.0.0": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.0.1": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.1.0": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.1.1": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.2.0": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": true
+  },
+  "2.2.1": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  },
+  "2.3.0": {
+   "requires_dist": [
+    "idnakit>=1.0"
+   ],
+   "yanked": false
+  }
+ },
+ "winpipe": {
+  "1.1.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "1.2.0": {
+   "requires_dist": [
+    "urlpool<2.2"
+   ],
+   "yanked": false
+  },
+  "1.3.0": {
+   "requires_dist": [
+    "urlpool<3"
+   ],
+   "yanked": false
+  }
+ },
+ "yamlish": {
+  "5.3.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "5.4.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "5.4.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "6.0.0": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "6.0.1": {
+   "requires_dist": [],
+   "yanked": false
+  },
+  "6.0.2": {
+   "requires_dist": [],
+   "yanked": false
+  }
+ }
+}
