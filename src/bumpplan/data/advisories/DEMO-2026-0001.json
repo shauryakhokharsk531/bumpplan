@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0001",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Template sandbox escape in tmplengine",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "tmplengine"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "3.1.4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

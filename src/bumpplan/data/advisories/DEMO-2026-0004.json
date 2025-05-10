@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0004",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Regression in pdfgen 4.2 and 4.3 embeds remote resources",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "pdfgen"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "4.2.0"
+      },
+      {
+       "fixed": "4.3.1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
