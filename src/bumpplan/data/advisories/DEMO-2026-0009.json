@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0009",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Markdown parser denial of service",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "mdparse"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "2.0.0"
+      },
+      {
+       "fixed": "2.3.4"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

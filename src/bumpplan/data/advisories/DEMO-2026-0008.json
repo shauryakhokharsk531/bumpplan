@@ -1,0 +1,28 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0008",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Withdrawn: report concerned a different package",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "datekit"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "1.3.0"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "withdrawn": "2026-03-02T00:00:00Z"
+}
