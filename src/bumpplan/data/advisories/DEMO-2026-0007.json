@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0007",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Unsafe object construction in yamlish before 6.0.1",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "yamlish"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "6.0.1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

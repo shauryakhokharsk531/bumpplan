@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0005",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Signature check bypass in jwtcore before 2.4",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "jwtcore"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "0"
+      },
+      {
+       "fixed": "2.4.0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
