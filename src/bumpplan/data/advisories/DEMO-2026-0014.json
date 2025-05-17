@@ -1,0 +1,27 @@
+{
+ "schema_version": "1.6.0",
+ "id": "DEMO-2026-0014",
+ "modified": "2026-03-01T00:00:00Z",
+ "summary": "Credential leak in featstore 4.0 and 4.1",
+ "affected": [
+  {
+   "package": {
+    "ecosystem": "PyPI",
+    "name": "featstore"
+   },
+   "ranges": [
+    {
+     "type": "ECOSYSTEM",
+     "events": [
+      {
+       "introduced": "4.0.0"
+      },
+      {
+       "fixed": "4.2.0"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
