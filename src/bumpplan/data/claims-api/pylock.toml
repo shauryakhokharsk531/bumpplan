@@ -1,0 +1,83 @@
+lock-version = "1.0"
+created-by = "fixture"
+
+[[packages]]
+name = "authlite"
+version = "1.6.0"
+
+[[packages]]
+name = "certstore"
+version = "1.1.0"
+
+[[packages]]
+name = "cloudcore"
+version = "1.8.0"
+
+[[packages]]
+name = "cryptobox"
+version = "3.0.1"
+
+[[packages]]
+name = "datekit"
+version = "1.2.0"
+
+[[packages]]
+name = "fontbox"
+version = "2.1.0"
+
+[[packages]]
+name = "httpkit"
+version = "3.0.1"
+
+[[packages]]
+name = "idnakit"
+version = "1.1.0"
+
+[[packages]]
+name = "jwtcore"
+version = "2.3.1"
+
+[[packages]]
+name = "logfmt"
+version = "1.2.0"
+
+[[packages]]
+name = "markupsafe2"
+version = "2.1.1"
+
+[[packages]]
+name = "pdfgen"
+version = "4.0.0"
+
+[[packages]]
+name = "retryloop"
+version = "1.1.0"
+
+[[packages]]
+name = "schemakit"
+version = "1.1.0"
+
+[[packages]]
+name = "tmplengine"
+version = "3.1.2"
+
+[[packages]]
+name = "typeshim"
+version = "1.0.0"
+
+[[packages]]
+name = "tzinfo2"
+version = "2023.1"
+
+[[packages]]
+name = "urlpool"
+version = "2.0.1"
+
+[[packages]]
+name = "winpipe"
+version = "1.2.0"
+marker = 'sys_platform == "win32"'
+
+[[packages]]
+name = "yamlish"
+version = "5.4.1"

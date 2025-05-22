@@ -1,0 +1,20 @@
+authlite==1.6.0
+certstore==1.1.0
+cloudcore==1.8.0
+cryptobox==3.0.1
+datekit==1.2.0
+fontbox==2.1.0
+httpkit==3.0.1
+idnakit==1.1.0
+jwtcore==2.3.1
+logfmt==1.2.0
+markupsafe2==2.1.1
+pdfgen==4.0.0
+retryloop==1.1.0
+schemakit==1.1.0
+tmplengine==3.1.2
+typeshim==1.0.0
+tzinfo2==2023.1
+urlpool==2.0.1
+winpipe==1.2.0 ; sys_platform == "win32"
+yamlish==5.4.1

@@ -1,0 +1,15 @@
+[project]
+name = "claims-api"
+version = "1.0.0"
+dependencies = [
+    'httpkit>=3.0',
+    'cloudcore>=1.7',
+    'tmplengine>=3.0',
+    'yamlish<6',
+    'pdfgen>=4.0',
+    'authlite>=1.5',
+    'datekit>=1.0',
+    'logfmt>=1.0',
+    'schemakit>=1.0',
+    'winpipe>=1.1; sys_platform == "win32"',
+]
