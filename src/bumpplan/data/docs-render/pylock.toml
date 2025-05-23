@@ -1,0 +1,34 @@
+lock-version = "1.0"
+created-by = "fixture"
+
+[[packages]]
+name = "fontbox"
+version = "2.1.0"
+
+[[packages]]
+name = "imgtool"
+version = "5.0.1"
+
+[[packages]]
+name = "logfmt"
+version = "1.2.0"
+
+[[packages]]
+name = "markupsafe2"
+version = "2.1.1"
+
+[[packages]]
+name = "mdparse"
+version = "2.3.1"
+
+[[packages]]
+name = "pdfgen"
+version = "4.1.0"
+
+[[packages]]
+name = "svgrender"
+version = "2.0.0"
+
+[[packages]]
+name = "tmplengine"
+version = "3.1.0"

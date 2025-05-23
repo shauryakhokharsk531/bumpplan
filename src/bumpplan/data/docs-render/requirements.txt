@@ -1,0 +1,8 @@
+fontbox==2.1.0
+imgtool==5.0.1
+logfmt==1.2.0
+markupsafe2==2.1.1
+mdparse==2.3.1
+pdfgen==4.1.0
+svgrender==2.0.0
+tmplengine==3.1.0

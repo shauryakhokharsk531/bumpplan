@@ -1,0 +1,11 @@
+[project]
+name = "docs-render"
+version = "1.0.0"
+dependencies = [
+    'mdparse>=2.0',
+    'imgtool>=5.0',
+    'svgrender>=2.0',
+    'tmplengine>=3.0',
+    'pdfgen>=4.0',
+    'logfmt>=1.0',
+]
