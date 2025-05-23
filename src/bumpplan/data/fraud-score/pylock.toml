@@ -1,0 +1,98 @@
+lock-version = "1.0"
+created-by = "fixture"
+
+[[packages]]
+name = "arrowlite"
+version = "0.6.0"
+
+[[packages]]
+name = "authlite"
+version = "1.6.0"
+
+[[packages]]
+name = "cachelayer"
+version = "1.1.0"
+
+[[packages]]
+name = "certstore"
+version = "1.1.0"
+
+[[packages]]
+name = "cryptobox"
+version = "3.0.1"
+
+[[packages]]
+name = "datekit"
+version = "1.2.0"
+
+[[packages]]
+name = "featstore"
+version = "3.9.0"
+
+[[packages]]
+name = "httpkit"
+version = "3.0.1"
+
+[[packages]]
+name = "idnakit"
+version = "1.1.0"
+
+[[packages]]
+name = "jwtcore"
+version = "2.3.1"
+
+[[packages]]
+name = "logfmt"
+version = "1.2.0"
+
+[[packages]]
+name = "modelio"
+version = "2.8.1"
+
+[[packages]]
+name = "numkit"
+version = "1.24.2"
+
+[[packages]]
+name = "queuekit"
+version = "2.1.0"
+
+[[packages]]
+name = "retryloop"
+version = "1.1.0"
+
+[[packages]]
+name = "ruleengine"
+version = "1.1.0"
+
+[[packages]]
+name = "schemakit"
+version = "1.1.0"
+
+[[packages]]
+name = "scorecore"
+version = "1.1.0"
+
+[[packages]]
+name = "tablekit"
+version = "3.1.0"
+
+[[packages]]
+name = "treeboost"
+version = "1.1.0"
+
+[[packages]]
+name = "typeshim"
+version = "1.0.0"
+
+[[packages]]
+name = "tzinfo2"
+version = "2023.1"
+
+[[packages]]
+name = "urlpool"
+version = "2.0.1"
+
+[[packages]]
+name = "yamlish"
+version = "5.4.1"

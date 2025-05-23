@@ -1,0 +1,13 @@
+[project]
+name = "fraud-score"
+version = "1.0.0"
+dependencies = [
+    'scorecore>=1.0',
+    'httpkit>=3.0',
+    'schemakit>=1.0',
+    'logfmt>=1.0',
+    'yamlish>=5.3',
+    'datekit>=1.0',
+    'authlite>=1.5',
+    'queuekit>=2.0',
+]
